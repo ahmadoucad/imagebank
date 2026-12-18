@@ -1,0 +1,6 @@
+<%@ page pageEncoding="UTF-8" %>
+<%-- Barre de navigation commune : incluse dans gallery.jsp et custom.jsp --%>
+<nav class="navbar">
+    <a href="${pageContext.request.contextPath}/">Aléatoire</a>
+    <a href="${pageContext.request.contextPath}/?page=select">Personnalisé</a>
+</nav>

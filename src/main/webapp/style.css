@@ -1,0 +1,102 @@
+:root {
+  /* Couleurs principales */
+  --color-navbar: #333333;
+  --color-white: #ffffff;
+  --color-text: #000000;
+  --color-legend: #1a73e8;
+  --color-border: #cccccc;
+  --color-fieldset: #7baaf7;
+
+  /* Typographie */
+  --font-family: Arial, Helvetica, sans-serif;
+  --font-size-sm: 13px;
+  --font-size-md: 14px;
+  --font-size-title: 24px;
+
+  /* Espacements */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 12px;
+  --spacing-lg: 16px;
+
+  /* Galerie */
+  --image-height: 100px;
+}
+
+/* Mise en page générale */
+body {
+  margin: var(--spacing-sm);
+  font-family: var(--font-family);
+  font-size: var(--font-size-md);
+  color: var(--color-text);
+}
+
+/* Barre de navigation sombre avec les deux liens */
+.navbar {
+  display: flex;
+  gap: var(--spacing-lg);
+  padding: var(--spacing-md) var(--spacing-sm);
+  background-color: var(--color-navbar);
+}
+
+/* Liens de la barre de navigation */
+.navbar a {
+  color: var(--color-white);
+  text-decoration: none; /* Supprime le soulignement des liens */
+  font-size: var(--font-size-sm);
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+/* Titre de la galerie */
+h1 {
+  margin: var(--spacing-md) 0 var(--spacing-sm);
+  font-size: var(--font-size-title);
+}
+
+/* Galerie : images alignées et passage à la ligne automatique */
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-xs);
+}
+
+/* Images : même hauteur, largeur proportionnelle */
+.gallery img {
+  height: var(--image-height);
+  width: auto;
+  border: 1px solid var(--color-border);
+}
+
+/* Cadre du formulaire */
+fieldset {
+  margin-top: var(--spacing-sm);
+  border: 1px solid var(--color-fieldset);
+}
+
+/* Titre du cadre */
+legend {
+  color: var(--color-legend);
+  font-weight: bold;
+  font-size: var(--font-size-sm);
+}
+
+/* Cellules du tableau du formulaire */
+td {
+  padding: var(--spacing-xs) var(--spacing-lg) var(--spacing-xs) 0;
+  font-size: var(--font-size-sm);
+}
+
+/* Message de la page d'erreur */
+.error-message {
+  font-weight: bold;
+}
+
+/* Lien de retour de la page d'erreur */
+.error-page a {
+  margin-left: var(--spacing-sm);
+  font-weight: bold;
+  font-size: var(--font-size-sm);
+}
