@@ -1,15 +1,15 @@
 # ImageBank
 
-**Auteur :** Cheikh Ahmadou DIOP – Master 2 SD, parcours SIME – Université de Rouen Normandie
+Auteur : Cheikh Ahmadou DIOP, Master 2 SD, parcours SIME, Université de Rouen Normandie.
 
 ## Architecture
 
-Application Jakarta EE (Servlet, JSP, CDI) organisée en **MVC** avec un **Front Controller** et le patron **Command**.
+Application Jakarta EE (Servlet, JSP, CDI) en MVC avec un Front Controller et le patron Command.
 
-- `controller/FrontController` : servlet unique ; charge les images au démarrage, exécute la commande choisie, puis transfère vers la vue.
-- `command/` : `RandomGalleryCommand` (50 images aléatoires) et `CustomGalleryCommand` (formulaire, galerie ou erreur), choisies par une méthode producer CDI (`CommandProducer`, qualifier `@Selected`).
-- `service/GalleryService` : logique métier et contrôle des paramètres.
-- `model/` : `Image`, `ImageCategory`, `ImageBank` (bean `@ApplicationScoped`).
-- `webapp/WEB-INF/views/` : vues `gallery.jsp`, `custom.jsp`, `error.jsp`.
+- controller : FrontController, la servlet unique qui reçoit toutes les requêtes et transfère vers la bonne vue
+- command : RandomGalleryCommand (50 images aléatoires) et CustomGalleryCommand (galerie par catégorie), choisies par la méthode producer CommandProducer
+- service : GalleryService, qui contrôle les paramètres et récupère les images
+- model : Image, ImageCategory et ImageBank
+- vues : gallery.jsp, custom.jsp et error.jsp
 
-Le WAR prêt au déploiement se trouve dans `target/imagebank.war`.
+Le WAR se trouve dans target/imagebank.war
